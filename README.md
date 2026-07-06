@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ## 📁 Project Structure
 
 <details>
@@ -72,3 +73,6 @@ README.md
 
 ```
 
+=======
+# Walmart-Sparkathon-main
+>>>>>>> acf68c27702ae7fe0c3d5920fce1744535302989
